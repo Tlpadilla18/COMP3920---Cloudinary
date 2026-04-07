@@ -19,5 +19,8 @@
 		"uuid": "^13.0.0"
 	},
 	"author": "Patrick",
-	"license": "ISC"
+	"license": "ISC",
+	"devDependencies": {
+		"nodemon": "^3.1.14"
+	}
 }
